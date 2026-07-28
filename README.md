@@ -79,6 +79,19 @@ Example:
 
 ---
 
+## Screenshots
+
+Popoup Preview
+
+![Popup Preview ](images/screenshot.png)
+
+
+Icon Position
+
+![Icon Position](images/screenshot1.png)
+
+---
+
 ## 📄 License
 
 Released under the MIT License.
@@ -95,4 +108,8 @@ Website:
 https://technicalhimanshu.in
 
 GitHub:
+<<<<<<< HEAD
 https://github.com/himanshuksah
+=======
+https://github.com/himanshuksah
+>>>>>>> 3fca269 (Images Added & Updated readme.md)
